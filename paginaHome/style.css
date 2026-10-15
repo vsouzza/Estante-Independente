@@ -10,6 +10,10 @@
   box-sizing: border-box;
 }
 
+@view-transition{
+  navigation: auto;
+}
+
 :root {
   --marromClaro: #f8f4ec;
   --marromMedio: #efe6d8;
@@ -30,6 +34,8 @@ main {
   display: flex;
   flex-direction: column;
 }
+
+/* ---------- HEADER ---------- */
 
 header {
   background-color: var(--marromClaro);
