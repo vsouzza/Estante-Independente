@@ -1,0 +1,359 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@view-transition{
+  navigation: auto;
+}
+
+:root {
+  --marromClaro: #f8f4ec;
+  --marromMedio: #efe6d8;
+  --marromEscuro: #855438;
+  --fontDM: "DM Sans", sans-serif;
+  --fontLora: "Lora", serif;
+  --textoEscuro: #4a3a30;     
+  --textoSuave: #7d6e63;      
+  --cinzaMarrom: #9a8b7e;     
+  --campo: #fffcf5;          
+  --bordaCampo: #e6dccd;     
+}
+
+body {
+  background-color: var(--marromClaro);
+  font-family: var(--fontDM);
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--textoEscuro);
+}
+
+.container_ger {
+  max-width: 1200px;
+  width: 95%;
+  margin: 0 auto;
+}
+
+.container_avaliacoes {
+  padding: 56px 0 40px;
+}
+
+.sobretitulo {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--marromEscuro);
+}
+
+.texto_apoio {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--textoSuave);
+}
+
+.texto_pequeno {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--textoSuave);
+}
+
+.box_avaliacoes {
+  padding: 24px;
+  background-color: var(--campo);
+  border: 1px solid var(--bordaCampo);
+  border-radius: 16px;
+}
+
+
+.topo_avaliacoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.topo_avaliacoes h2 {
+  margin-bottom: 8px;
+  font-family: var(--fontLora);
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.2;
+  color: var(--textoEscuro);
+}
+
+.box_resumo {
+  width: 239px;
+  padding: 18px 16px;
+  background-color: var(--marromMedio);
+  border-radius: 16px;
+}
+
+.resumo_nota {
+  margin-top: 6px;
+  font-family: var(--fontLora);
+  font-size: 34px;
+  line-height: 1.2;
+  color: var(--textoEscuro);
+}
+
+.resumo_total {
+  font-size: 14px;
+  color: var(--textoSuave);
+}
+
+.colunas_avaliacoes {
+  display: grid;
+  grid-template-columns: minmax(0, 1.86fr) minmax(0, 1fr);
+  column-gap: 26px;
+  align-items: start;
+  margin-top: 28px;
+}
+
+.colunas_avaliacoes h3 {
+  margin-bottom: 20px;
+  font-family: var(--fontLora);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--textoEscuro);
+}
+
+
+.card_comentario {
+  margin-bottom: 18px;
+  padding: 20px 22px;
+  background-color: var(--marromClaro);
+  border: 1px solid var(--bordaCampo);
+  border-radius: 14px;
+}
+
+.card_comentario:last-child {
+  margin-bottom: 0;
+}
+
+.topo_comentario {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.box_leitor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.avatar_leitor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  background-color: var(--marromMedio);
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--marromEscuro);
+}
+
+.nome_leitor {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--textoEscuro);
+}
+
+.perfil_leitor {
+  font-size: 13px;
+  color: var(--textoSuave);
+}
+
+.box_nota_leitor {
+  text-align: right;
+}
+
+.nota_leitor {
+  margin-top: 2px;
+  font-family: var(--fontLora);
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--textoEscuro);
+}
+
+.texto_comentario {
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--textoSuave);
+}
+
+.card_formulario {
+  margin-bottom: 18px;
+  padding: 20px 22px 22px;
+  background-color: var(--marromClaro);
+  border: 1px solid var(--bordaCampo);
+  border-radius: 14px;
+  transition: 0.7s ease;
+}
+
+.card_formulario .texto_pequeno {
+  margin-top: 16px;
+  line-height: 1.4;
+}
+
+/* ----- Estrelas -----
+   Cada estrela é um botão de rádio (so dá para marcar um).
+   O input fica escondido e a estrela é desenhada dentro do label.
+   Como o HTML está na ordem 5,4,3,2,1 e o CSS inverte,
+   o símbolo "~" consegue pintar todas as estrelas até a escolhida. */
+.box_estrelas {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.box_estrelas input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.box_estrelas label {
+  display: block;
+  line-height: 0;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.box_estrelas svg {
+  width: 20px;
+  height: 20px;
+  fill: transparent;
+  stroke: var(--marromEscuro);
+  transition: 0.3s ease;
+}
+
+.box_estrelas input:checked ~ label svg,
+.box_estrelas label:hover svg,
+.box_estrelas label:hover ~ label svg {
+  fill: var(--marromEscuro);
+}
+
+.box_estrelas input:focus-visible + label {
+  outline: 2px solid var(--marromEscuro);
+  outline-offset: 2px;
+}
+
+.card_comentario_usuario:focus-within {
+  border-color: var(--marromEscuro);
+}
+
+.card_comentario_usuario label {
+  margin-bottom: 13px;
+}
+
+.card_comentario_usuario textarea {
+  display: block;
+  width: 100%;
+  height: 60px;
+  border: none;
+  outline: none;
+  background: transparent;
+  resize: none;
+  font-family: var(--fontDM);
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--textoEscuro);
+}
+
+.card_comentario_usuario textarea::placeholder {
+  color: var(--cinzaMarrom);
+}
+
+.botao_avaliar {
+  display: inline-block;
+  height: 46px;
+  padding: 0 24px;
+  background-color: var(--marromEscuro);
+  color: var(--marromClaro);
+  border: var(--marromEscuro) 1px solid;
+  border-radius: 9px;
+  font-family: var(--fontDM);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.7s ease-out;
+}
+
+.botao_avaliar:hover {
+  transform: scale(1.05);
+  background-color: transparent;
+  color: var(--marromEscuro);
+}
+
+.box_avaliar > .texto_pequeno {
+  margin-top: 10px;
+}
+
+
+/* ---------- MEDIA ---------- */
+@media (max-width: 1000px) {
+  .colunas_avaliacoes {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 40px;
+  }
+}
+
+/* ---------- MEDIA ---------- */
+@media (max-width: 700px) {
+  .box_avaliacoes {
+    padding: 20px 16px;
+  }
+
+  .topo_avaliacoes {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .topo_avaliacoes h2 {
+    font-size: 24px;
+  }
+
+  .box_resumo {
+    width: 100%;
+  }
+
+  .colunas_avaliacoes h3 {
+    font-size: 22px;
+  }
+
+  .card_comentario,
+  .card_formulario {
+    padding: 18px 16px;
+  }
+
+  .texto_comentario,
+  .card_comentario_usuario textarea {
+    font-size: 14px;
+  }
+
+  .card_comentario_usuario textarea {
+    height: 100px;
+  }
+}

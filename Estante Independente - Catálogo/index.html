@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estante independente - Catálogo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <header>
+    <div class="container_ger container_header">
+      <img src="../../imgs/ESTANTE INDEPENDENTE SVG.svg" alt="" />
+      <nav class="nav_header">
+        <a href="#">Descobrir</a>
+        <a href="#">Autores</a>
+        <a href="../Estante-Independente/paginaHome/">Inicio</a>
+      </nav>
+      <div class="box_busca">
+        <input placeholder="Busque por livros, autores ou histórias..." type="search">
+        <svg xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 640 640">
+          <path
+            d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+        </svg>
+      </div>
+      <a class="botao_entrar" href="#">Entrar</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="generos_catalogo">
+      <div class="container_ger">
+        <div class="topo_generos">
+          <h1 class="titulo_generos">Qual história combina com o seu momento?</h1>
+          <a class="link_generos" href="#">Todos os gêneros
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17 17 7M8 7h9v9" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="lista_generos">
+          <a class="botao_genero botao_genero_ativo" href="#">Todos</a>
+          <a class="botao_genero" href="#">Romance</a>
+          <a class="botao_genero" href="#">Ficção contemporânea</a>
+          <a class="botao_genero" href="#">Fantasia</a>
+          <a class="botao_genero" href="#">Mistério</a>
+          <a class="botao_genero" href="#">Poesia</a>
+          <a class="botao_genero" href="#">Contos</a>
+          <a class="botao_genero" href="#">Não ficção</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="acervo_catalogo">
+      <div class="container_ger">
+
+        <div class="topo_acervo">
+          <div>
+            <span class="span_acervo1">Escolhidos a dedo</span>
+            <h2 class="titulo_acervo">Sua próxima leitura começa aqui</h2>
+          </div>
+          <a class="link_acervo" href="#">Ver todo o catálogo
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="barra_abas">
+          <div class="lista_abas">
+            <a class="botao_aba botao_aba_ativo" href="#">Todos os livros</a>
+            <a class="botao_aba" href="#">Incluídos na assinatura</a>
+            <a class="botao_aba" href="#">Compra avulsa</a>
+          </div>
+          <span class="span_acervo2">E-books · Curadoria Entrelinhas</span>
+        </div>
+
+        <div class="grade_livros">
+
+          <article class="card_livro">
+            <a class="capa_livro" href="#">
+              <img src="../../imgs/o-que-fica-depois-da-chuva.png" alt="Capa do livro O que fica depois da chuva"
+                loading="lazy">
+            </a>
+            <div class="linha_livro">
+              <span class="span_livro_genero">Romance</span>
+              <span class="span_livro_nota">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" />
+                </svg>
+                4,9
+              </span>
+            </div>
+            <h3 class="titulo_livro">O que fica depois da chuva</h3>
+            <p class="autor_livro">Clara Azevedo</p>
+            <span class="selo_livro">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z" />
+              </svg>
+              Incluído na assinatura
+            </span>
+            <div class="preco_livro">
+              <span class="span_livro_preco1">Ler com assinatura</span>
+              <span class="span_livro_preco2">Ou compre por R$ 24,90</span>
+            </div>
+          </article>
+
+          <article class="card_livro">
+            <a class="capa_livro" href="#">
+              <img src="../../imgs/a-casa-das-mares.png" alt="Capa do livro A casa das marés" loading="lazy">
+            </a>
+            <div class="linha_livro">
+              <span class="span_livro_genero">Ficção contemporânea</span>
+              <span class="span_livro_nota">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" />
+                </svg>
+                4,9
+              </span>
+            </div>
+            <h3 class="titulo_livro">A casa das marés</h3>
+            <p class="autor_livro">Helena Duarte</p>
+            <span class="selo_livro">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6" />
+              </svg>
+              Compra avulsa
+            </span>
+            <div class="preco_livro">
+              <span class="span_livro_preco1">Comprar por R$ 32,90</span>
+              <span class="span_livro_preco2">Sem assinatura · Não incluído no plano</span>
+            </div>
+          </article>
+
+          <article class="card_livro">
+            <a class="capa_livro" href="#">
+              <img src="../../imgs/pequeno-atlas-do-silencio.png" alt="Capa do livro Pequeno atlas do silêncio"
+                loading="lazy">
+            </a>
+            <div class="linha_livro">
+              <span class="span_livro_genero">Poesia</span>
+              <span class="span_livro_nota">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" />
+                </svg>
+                4,9
+              </span>
+            </div>
+            <h3 class="titulo_livro">Pequeno atlas do silêncio</h3>
+            <p class="autor_livro">Rafael Nascimento</p>
+            <span class="selo_livro">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z" />
+              </svg>
+              Incluído na assinatura
+            </span>
+            <div class="preco_livro">
+              <span class="span_livro_preco1">Ler com assinatura</span>
+              <span class="span_livro_preco2">Ou compre por R$ 19,90</span>
+            </div>
+          </article>
+
+          <article class="card_livro">
+            <a class="capa_livro" href="#">
+              <img src="../../imgs/a-cidade-que-dorme-em-mim.png" alt="Capa do livro A cidade que dorme em mim"
+                loading="lazy">
+            </a>
+            <div class="linha_livro">
+              <span class="span_livro_genero">Contos</span>
+              <span class="span_livro_nota">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" />
+                </svg>
+                4,7
+              </span>
+            </div>
+            <h3 class="titulo_livro">A cidade que dorme em mim</h3>
+            <p class="autor_livro">Beatriz Monteiro</p>
+            <span class="selo_livro">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z" />
+              </svg>
+              Incluído na assinatura
+            </span>
+            <div class="preco_livro">
+              <span class="span_livro_preco1">Ler com assinatura</span>
+              <span class="span_livro_preco2">Ou compre por R$ 22,90</span>
+            </div>
+          </article>
+
+          <article class="card_livro">
+            <a class="capa_livro" href="#">
+              <img src="../../imgs/onde-o-tempo-cria-raizes.png" alt="Capa do livro Onde o tempo cria raízes"
+                loading="lazy">
+            </a>
+            <div class="linha_livro">
+              <span class="span_livro_genero">Fantasia</span>
+              <span class="span_livro_nota">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" />
+                </svg>
+                4,8
+              </span>
+            </div>
+            <h3 class="titulo_livro">Onde o tempo cria raízes</h3>
+            <p class="autor_livro">Lucas Moreira</p>
+            <span class="selo_livro">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6" />
+              </svg>
+              Compra avulsa
+            </span>
+            <div class="preco_livro">
+              <span class="span_livro_preco1">Comprar por R$ 29,90</span>
+              <span class="span_livro_preco2">Sem assinatura · Não incluído no plano</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container_ger container_footer">
+      <p class="frase_footer">Histórias que aproximam.</p>
+      <nav class="nav_footer">
+        <a href="#">Ajuda</a>
+        <a href="#">Termos de uso</a>
+        <a href="#">Privacidade</a>
+      </nav>
+      <p class="copy_footer">© 2026 Entrelinhas</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
